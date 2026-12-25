@@ -1,0 +1,44 @@
+# Eroded Dreamscapes — Starship Prompt ("Refracted Ash")
+# Palette: Void Basalt (#0D0F12) | Spectral Cyan (#2CE6FF) | Astral Violet (#C06BFF) |
+#          Prism Coral (#FF5757) | Prism Emerald (#34E89E) | Refractor Amber (#FFB020) |
+#          Soft Chalk (#E4E8EF) | Chalk Bone (#F2F4F8) | Cracked Pebble (#8B94A3)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #2CE6FF)"
+error_symbol = "[❯](bold #FF5757)"
+
+[directory]
+style = "bold #2CE6FF"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #F2F4F8"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#FF5757"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#C06BFF"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#E4E8EF"
+modified = "[●](#FFB020) "
+untracked = "[?](#2CE6FF) "
+deleted = "[×](#FF5757) "
+conflicted = "[!](#FF5757 bold) "
+staged = "[+](#34E89E) "
+renamed = "[»](#FFB020) "
+ahead = "[⇡${count}](#34E89E) "
+behind = "[⇣${count}](#8B94A3) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#FFB020) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#FFB020) "

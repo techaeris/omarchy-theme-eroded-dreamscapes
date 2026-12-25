@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Eroded Dreamscapes theme-set hook
+# Adapts wallpapers to native per-monitor resolutions (DP-5 2560x1440 16:9,
+# DP-7 5120x2160 21:9 Ultrawide, etc.) and updates per-monitor-backgrounds.json
+# for the `techaeris.background` Omarchy shell plugin.
+set -u
+
+THEME_SLUG="eroded-dreamscapes"
+ACTIVE_THEME="${1:-}"
+if [[ -z "$ACTIVE_THEME" && -f "$HOME/.local/state/omarchy/current/theme.name" ]]; then
+  ACTIVE_THEME="$(tr -d '[:space:]' < "$HOME/.local/state/omarchy/current/theme.name")"
+fi
+[[ "$ACTIVE_THEME" == "$THEME_SLUG" ]] || exit 0
+
+for script in \
+  "$HOME/.config/omarchy/themes/${THEME_SLUG}/scripts/adapt-wallpapers.sh" \
+  "$HOME/Projects/omarchy-theme-${THEME_SLUG}/scripts/adapt-wallpapers.sh"; do
+  if [[ -x "$script" ]]; then
+    "$script" >/dev/null 2>&1 || true
+    precache_lock="${XDG_RUNTIME_DIR:-/tmp}/omarchy-adapt-precache-${THEME_SLUG}.lock"
+    if [[ -f "$precache_lock" ]]; then
+      (
+        flock -w 30 "$precache_lock" true 2>/dev/null || true
+        "$script" --no-precache >/dev/null 2>&1 || true
+      ) >/dev/null 2>&1 &
+      disown || true
+    fi
+    break
+  fi
+done

@@ -1,0 +1,42 @@
+/**
+ * @name Eroded Dreamscapes
+ * @description Refracted Ash cool obsidian dark theme with spectral prism accents for Discord / Vesktop
+ * @author techaeris
+ * @version 1.0.0
+ */
+
+:root {
+  --ed-basalt: #0d0f12;
+  --ed-void: #07080a;
+  --ed-slate: #161a20;
+  --ed-hairline: #262c36;
+  --ed-chalk: #e4e8ef;
+  --ed-bone: #f2f4f8;
+  --ed-pebble: #8b94a3;
+  --ed-cyan: #2ce6ff;
+  --ed-violet: #c06bff;
+  --ed-coral: #ff5757;
+  --ed-amber: #ffb020;
+  --ed-emerald: #34e89e;
+}
+
+.theme-dark {
+  --background-primary: var(--ed-basalt);
+  --background-secondary: var(--ed-void);
+  --background-secondary-alt: #0a0c0f;
+  --background-tertiary: #050608;
+  --background-floating: var(--ed-slate);
+  --background-accent: var(--ed-cyan);
+  --brand-experiment: var(--ed-cyan);
+  --brand-experiment-560: #1ab8d4;
+  --text-normal: var(--ed-chalk);
+  --text-muted: var(--ed-pebble);
+  --text-link: var(--ed-cyan);
+  --header-primary: var(--ed-bone);
+  --header-secondary: var(--ed-pebble);
+  --interactive-active: var(--ed-bone);
+  --interactive-hover: var(--ed-cyan);
+  --status-positive: var(--ed-emerald);
+  --status-warning: var(--ed-amber);
+  --status-danger: var(--ed-coral);
+}

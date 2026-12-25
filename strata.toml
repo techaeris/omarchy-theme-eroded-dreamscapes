@@ -1,0 +1,21 @@
+# Eroded Dreamscapes — Custom Strata File Manager Palette ("Refracted Ash")
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Eroded Dreamscapes" in Strata's library.
+
+[[themes]]
+id = "eroded-dreamscapes"
+name = "Eroded Dreamscapes"
+background = "#0D0F12"
+surface = "#161A20"
+text = "#E4E8EF"
+accent = "#2CE6FF"
+danger = "#FF5757"
+muted = "#07080A"
+highlight = "#1E242E"
+border = "#262C36"
+dim_text = "#8B94A3"
+syntax_keyword = "#C06BFF"
+syntax_string = "#34E89E"
+syntax_constant = "#FFB020"
+syntax_type = "#2CE6FF"
+syntax_preprocessor = "#FF5757"

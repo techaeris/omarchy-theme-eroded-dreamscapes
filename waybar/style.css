@@ -1,0 +1,183 @@
+/* Eroded Dreamscapes — Waybar Style ("Refracted Ash") */
+/* Cool Void Basalt bar (#0D0F12 -> #07080A), Hairline Ash (#262C36) chrome,
+   Spectral Cyan (#2CE6FF) active focus, Astral Violet (#C06BFF), Prism Coral (#FF5757),
+   Prism Emerald (#34E89E), Refractor Amber (#FFB020), and geometric sans/mono typography. */
+
+@define-color basalt     #0D0F12;
+@define-color slate      #161A20;
+@define-color deep_void  #07080A;
+@define-color hairline   #262C36;
+@define-color chalk      #E4E8EF;
+@define-color bone       #F2F4F8;
+@define-color pebble     #8B94A3;
+@define-color cyan       #2CE6FF;
+@define-color violet     #C06BFF;
+@define-color coral      #FF5757;
+@define-color emerald    #34E89E;
+@define-color amber      #FFB020;
+
+* {
+  font-family: "Montserrat", "Commissioner", "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+  min-height: 0;
+}
+
+window#waybar {
+  background: linear-gradient(180deg, rgba(22, 26, 32, 0.92) 0%, rgba(13, 15, 18, 0.94) 100%);
+  color: @chalk;
+  border-radius: 8px;
+  border: 1px solid @hairline;
+  box-shadow: inset 0 1px 0 rgba(44, 230, 255, 0.12), 0 4px 16px rgba(7, 8, 10, 0.72);
+}
+
+tooltip {
+  background: rgba(7, 8, 10, 0.96);
+  border: 1px solid @cyan;
+  border-radius: 7px;
+  color: @bone;
+}
+
+tooltip label {
+  color: @bone;
+  padding: 4px 8px;
+}
+
+/* Spectral Prism Launcher Pill */
+#custom-prism {
+  background: linear-gradient(125deg, rgba(44, 230, 255, 0.20) 0%, rgba(192, 107, 255, 0.22) 55%, rgba(255, 87, 87, 0.20) 100%);
+  color: @bone;
+  font-family: "JetBrainsMono Nerd Font", "Montserrat", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 0 14px;
+  margin: 3px 4px;
+  border-radius: 6px;
+  border: 1px solid rgba(44, 230, 255, 0.78);
+  box-shadow: inset 0 1px 0 rgba(242, 244, 248, 0.16);
+}
+
+#custom-prism:hover {
+  background: linear-gradient(125deg, rgba(44, 230, 255, 0.34) 0%, rgba(192, 107, 255, 0.32) 55%, rgba(255, 87, 87, 0.28) 100%);
+  border-color: @cyan;
+}
+
+/* Workspaces with Luminous Spectral Cyan Active Pill */
+#workspaces {
+  background: rgba(7, 8, 10, 0.65);
+  border-radius: 6px;
+  padding: 2px 4px;
+  margin: 3px 2px;
+  border: 1px solid @hairline;
+}
+
+#workspaces button {
+  color: @pebble;
+  padding: 0 9px;
+  margin: 1px 2px;
+  border-radius: 4px;
+  background: transparent;
+  transition: all 140ms ease;
+}
+
+#workspaces button:hover {
+  background: rgba(44, 230, 255, 0.16);
+  color: @bone;
+}
+
+#workspaces button.active {
+  background: linear-gradient(125deg, #2CE6FF 0%, #7B9CFF 55%, #C06BFF 100%);
+  color: @deep_void;
+  font-weight: 700;
+  border: 1px solid rgba(242, 244, 248, 0.45);
+}
+
+#workspaces button.urgent {
+  background: @coral;
+  color: @deep_void;
+}
+
+#window {
+  color: @chalk;
+  padding: 0 10px;
+  font-weight: 500;
+}
+
+/* Center Clock & Media Pills */
+#clock,
+#mpris {
+  background: rgba(7, 8, 10, 0.65);
+  color: @bone;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  padding: 0 12px;
+  margin: 3px 2px;
+  border-radius: 6px;
+  border: 1px solid @hairline;
+}
+
+#clock {
+  border-color: rgba(44, 230, 255, 0.40);
+}
+
+#mpris {
+  color: @violet;
+  border-color: rgba(192, 107, 255, 0.45);
+}
+
+/* Right System Telemetry & Tray */
+#cpu,
+#memory,
+#pulseaudio,
+#network,
+#battery,
+#tray {
+  background: rgba(7, 8, 10, 0.62);
+  color: @chalk;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  padding: 0 10px;
+  margin: 3px 2px;
+  border-radius: 6px;
+  border: 1px solid @hairline;
+}
+
+#cpu {
+  color: @cyan;
+}
+
+#memory {
+  color: @violet;
+}
+
+#pulseaudio.muted {
+  color: @amber;
+  border-color: rgba(255, 176, 32, 0.55);
+}
+
+#network.disconnected {
+  color: @coral;
+  border-color: rgba(255, 87, 87, 0.55);
+}
+
+#battery.charging {
+  color: @emerald;
+  border-color: rgba(52, 232, 158, 0.55);
+}
+
+#battery.warning:not(.charging) {
+  background: rgba(255, 176, 32, 0.18);
+  color: @amber;
+  border-color: @amber;
+}
+
+#battery.critical:not(.charging) {
+  background: rgba(255, 87, 87, 0.24);
+  color: @bone;
+  border-color: @coral;
+}
+
+#tray {
+  margin-right: 4px;
+  background: rgba(22, 26, 32, 0.85);
+  border-color: rgba(44, 230, 255, 0.34);
+}

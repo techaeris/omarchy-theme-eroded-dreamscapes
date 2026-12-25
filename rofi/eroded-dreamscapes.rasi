@@ -1,0 +1,151 @@
+/* Eroded Dreamscapes — Rofi Launcher ("Refracted Ash") */
+
+* {
+    bg-basalt:      rgba(13, 15, 18, 0.95);
+    bg-void:        rgba(7, 8, 10, 0.96);
+    bg-slate:       #161A20;
+    hairline:       #262C36;
+    cyan:           #2CE6FF;
+    violet:         #C06BFF;
+    coral:          #FF5757;
+    emerald:        #34E89E;
+    amber:          #FFB020;
+    fg-bone:        #F2F4F8;
+    fg-chalk:       #E4E8EF;
+    fg-pebble:      #8B94A3;
+
+    background-color: transparent;
+    text-color:       @fg-chalk;
+    font:             "JetBrainsMono Nerd Font 10.5";
+}
+
+window {
+    location:         center;
+    anchor:           center;
+    width:            648px;
+    border-radius:    10px;
+    border:           2px solid;
+    border-color:     @cyan;
+    background-color: @bg-basalt;
+    padding:          0px;
+}
+
+mainbox {
+    spacing:          10px;
+    padding:          14px;
+    background-color: transparent;
+    children:         [ "inputbar", "message", "listview", "mode-switcher" ];
+}
+
+inputbar {
+    spacing:          10px;
+    padding:          12px 16px;
+    border-radius:    7px;
+    border:           1px solid;
+    border-color:     @hairline;
+    background-color: @bg-slate;
+    text-color:       @fg-bone;
+    children:         [ "prompt", "entry" ];
+}
+
+prompt {
+    padding:          4px 10px;
+    border-radius:    5px;
+    background-color: @cyan;
+    text-color:       #07080A;
+    font:             "JetBrainsMono Nerd Font Bold 10.5";
+}
+
+entry {
+    background-color: transparent;
+    text-color:       @fg-bone;
+    placeholder:      "ERODED DREAMSCAPES  //  Search applications...";
+    placeholder-color: @fg-pebble;
+    vertical-align:   0.5;
+}
+
+listview {
+    columns:          1;
+    lines:            8;
+    cycle:            true;
+    dynamic:          true;
+    scrollbar:        true;
+    layout:           vertical;
+    spacing:          6px;
+    background-color: transparent;
+}
+
+scrollbar {
+    width:            4px;
+    border:           0px;
+    handle-color:     @cyan;
+    handle-width:     4px;
+    padding:          0px 0px 0px 6px;
+}
+
+element {
+    spacing:          12px;
+    padding:          9px 14px;
+    border-radius:    7px;
+    background-color: transparent;
+    text-color:       @fg-chalk;
+    cursor:           pointer;
+}
+
+element normal.active {
+    background-color: @bg-slate;
+    text-color:       @cyan;
+}
+
+element normal.urgent {
+    background-color: rgba(255, 176, 32, 0.16);
+    text-color:       @amber;
+}
+
+element selected.normal {
+    background-color: @bg-slate;
+    border:           1px solid;
+    border-color:     @cyan;
+    text-color:       @fg-bone;
+}
+
+element selected.active {
+    background-color: @violet;
+    border:           1px solid;
+    border-color:     @cyan;
+    text-color:       #07080A;
+}
+
+element selected.urgent {
+    background-color: @coral;
+    text-color:       #07080A;
+}
+
+element-icon {
+    size:             24px;
+    background-color: transparent;
+    vertical-align:   0.5;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+    vertical-align:   0.5;
+}
+
+mode-switcher {
+    spacing:          8px;
+    background-color: transparent;
+}
+
+button {
+    padding:          7px 12px;
+    border-radius:    6px;
+    background-color: @bg-slate;
+    text-color:       @fg-pebble;
+}
+
+button selected {
+    background-color: @cyan;
+    text-color:       #07080A;
+}

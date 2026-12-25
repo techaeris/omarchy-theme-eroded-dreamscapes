@@ -1,0 +1,64 @@
+/* Eroded Dreamscapes — Wofi Launcher ("Refracted Ash") */
+
+window {
+  margin: 0px;
+  border: 2px solid #2CE6FF;
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(22, 26, 32, 0.96) 0%, rgba(13, 15, 18, 0.98) 100%);
+  font-family: "JetBrainsMono Nerd Font", "Montserrat", sans-serif;
+  font-size: 13px;
+  color: #E4E8EF;
+}
+
+#outer-box {
+  margin: 12px;
+  background-color: transparent;
+}
+
+#input {
+  margin: 0px 0px 10px 0px;
+  padding: 10px 14px;
+  border-radius: 7px;
+  border: 1px solid #262C36;
+  background: linear-gradient(180deg, rgba(22, 26, 32, 0.96) 0%, rgba(7, 8, 10, 0.98) 100%);
+  color: #F2F4F8;
+  font-weight: 600;
+}
+
+#input:focus {
+  border-color: #2CE6FF;
+}
+
+#inner-box {
+  margin: 0px;
+  background-color: transparent;
+}
+
+#scroll {
+  margin: 0px;
+  background-color: transparent;
+}
+
+#entry {
+  padding: 8px 12px;
+  margin: 2px 0px;
+  border-radius: 7px;
+  background-color: transparent;
+  color: #E4E8EF;
+}
+
+#entry:selected {
+  background: linear-gradient(90deg, rgba(44, 230, 255, 0.22) 0%, rgba(192, 107, 255, 0.22) 60%, rgba(255, 87, 87, 0.16) 100%);
+  border: 1px solid #2CE6FF;
+  color: #F2F4F8;
+  font-weight: 700;
+}
+
+#text {
+  margin-left: 10px;
+  color: inherit;
+}
+
+#img {
+  margin-right: 4px;
+}

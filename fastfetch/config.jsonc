@@ -1,0 +1,157 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/eroded-prism.txt",
+    "color": {
+      "1": "38;2;44;230;255",
+      "2": "38;2;52;232;158",
+      "3": "38;2;255;176;32",
+      "4": "38;2;255;87;87",
+      "5": "38;2;192;107;255",
+      "6": "38;2;90;169;255",
+      "7": "38;2;139;148;163",
+      "8": "38;2;228;232;239",
+      "9": "38;2;242;244;248"
+    },
+    "padding": {
+      "top": 2,
+      "right": 4,
+      "left": 2
+    }
+  },
+  "display": {
+    "disableLinewrap": true
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;38;44;54m┌──────────────\u001b[38;2;44;230;255m▌ \u001b[1;38;2;242;244;248mERODED DREAMSCAPES\u001b[0m \u001b[38;2;192;107;255m▐\u001b[38;2;38;44;54m────────────────────┐\u001b[0m"
+    },
+    {
+      "type": "host",
+      "key": " Prism",
+      "keyColor": "38;2;44;230;255"
+    },
+    {
+      "type": "command",
+      "key": "│ ├",
+      "keyColor": "38;2;44;230;255",
+      "text": "omarchy-branding-about-cpu name"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "format": "{#38;2;44;230;255}│ │   {#38;2;139;148;163}{result}{#}",
+      "text": "omarchy-branding-about-cpu details"
+    },
+    {
+      "type": "gpu",
+      "key": "│ ├",
+      "detectionMethod": "pci",
+      "format": "{name}",
+      "keyColor": "38;2;44;230;255"
+    },
+    {
+      "type": "display",
+      "key": "│ ├󱄄",
+      "keyColor": "38;2;44;230;255"
+    },
+    {
+      "type": "disk",
+      "key": "│ ├󰋊",
+      "keyColor": "38;2;44;230;255"
+    },
+    {
+      "type": "memory",
+      "key": "└ └",
+      "keyColor": "38;2;44;230;255"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;38;44;54m└───────────────────────────────────────────────────────┘\u001b[0m"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;38;44;54m┌────────────────────\u001b[38;2;192;107;255m▌ \u001b[1;38;2;242;244;248mSystem\u001b[0m \u001b[38;2;255;87;87m▐\u001b[38;2;38;44;54m─────────────────────────┐\u001b[0m"
+    },
+    {
+      "type": "command",
+      "key": "\ue900 OS",
+      "keyColor": "38;2;192;107;255",
+      "text": "version=$(omarchy-version 2>/dev/null || echo '4.6+') && echo \"Omarchy $version  •  Eroded Dreamscapes\""
+    },
+    {
+      "type": "command",
+      "key": "│ ├󰘬",
+      "keyColor": "38;2;192;107;255",
+      "text": "omarchy-version-branch"
+    },
+    {
+      "type": "title",
+      "key": "│ ├󰟀",
+      "keyColor": "38;2;192;107;255",
+      "format": "{host-name}"
+    },
+    {
+      "type": "kernel",
+      "key": "│ ├",
+      "keyColor": "38;2;192;107;255"
+    },
+    {
+      "type": "wm",
+      "key": "│ ├",
+      "keyColor": "38;2;192;107;255"
+    },
+    {
+      "type": "packages",
+      "key": "│ ├󰏖",
+      "keyColor": "38;2;192;107;255"
+    },
+    {
+      "type": "command",
+      "key": "│ ├󰸌",
+      "keyColor": "38;2;192;107;255",
+      "text": "printf 'Refracted Ash  \\033[38;2;13;15;18m●\\033[38;2;22;26;32m●\\033[38;2;38;44;54m●\\033[38;2;44;230;255m●\\033[38;2;52;232;158m●\\033[38;2;255;176;32m●\\033[38;2;255;87;87m●\\033[38;2;192;107;255m●\\033[38;2;242;244;248m●\\033[0m'"
+    },
+    {
+      "type": "terminalfont",
+      "key": "└ └",
+      "keyColor": "38;2;192;107;255"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;38;44;54m└───────────────────────────────────────────────────────┘\u001b[0m"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;38;44;54m┌──────────────\u001b[38;2;52;232;158m▌ \u001b[1;38;2;242;244;248mAge / Uptime / Update\u001b[0m \u001b[38;2;255;176;32m▐\u001b[38;2;38;44;54m────────────────┐\u001b[0m"
+    },
+    {
+      "type": "command",
+      "key": "󱦟 OS Age",
+      "keyColor": "38;2;52;232;158",
+      "text": "days=$(( ($(date +%s) - $(stat -c %W /var/log)) / 86400 )); omarchy-i18n --count \"$days\" about.days \"$days\""
+    },
+    {
+      "type": "command",
+      "key": "󱫐 Uptime",
+      "keyColor": "38;2;255;176;32",
+      "text": "up=$(cut -d. -f1 /proc/uptime); d=$((up / 86400)); h=$((up % 86400 / 3600)); m=$((up % 3600 / 60)); if [ \"$d\" -gt 0 ]; then omarchy-i18n agents.durationDaysHours \"$d\" \"$h\"; elif [ \"$h\" -gt 0 ]; then omarchy-i18n battery.durationHoursMinutes \"$h\" \"$m\"; else omarchy-i18n battery.durationMinutes \"$m\"; fi"
+    },
+    {
+      "type": "command",
+      "key": " Update",
+      "keyColor": "38;2;255;87;87",
+      "text": "updated=$(omarchy-version-pkgs); echo \"$updated\""
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;38;44;54m└───────────────────────────────────────────────────────┘\u001b[0m"
+    },
+    "break"
+  ]
+}

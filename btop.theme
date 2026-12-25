@@ -1,0 +1,88 @@
+# Eroded Dreamscapes — btop System Monitor Theme ("Refracted Ash")
+# Void Basalt (#0D0F12), Dust Slate (#161A20), Hairline Ash (#262C36),
+# Spectral Cyan (#2CE6FF), Prism Coral (#FF5757), Refractor Amber (#FFB020),
+# Prism Emerald (#34E89E), and Astral Violet (#C06BFF).
+
+# Main background (Void Basalt)
+theme[main_bg]="#0D0F12"
+
+# Main text color (Soft Chalk)
+theme[main_fg]="#E4E8EF"
+
+# Title color for boxes (Chalk Bone)
+theme[title]="#F2F4F8"
+
+# Highlight color for keyboard shortcuts (Spectral Cyan)
+theme[hi_fg]="#2CE6FF"
+
+# Background color of selected item in processes box (Dust Slate / Spectral Cyan)
+theme[selected_bg]="#161A20"
+
+# Foreground color of selected item in processes box (Spectral Cyan)
+theme[selected_fg]="#2CE6FF"
+
+# Color of inactive/disabled text (Cracked Pebble)
+theme[inactive_fg]="#8B94A3"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#F2F4F8"
+
+# Background color of the percentage meters (Dust Slate)
+theme[meter_bg]="#161A20"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#34E89E"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#2CE6FF"
+theme[mem_box]="#C06BFF"
+theme[net_box]="#34E89E"
+theme[proc_box]="#FFB020"
+
+# Box divider line and small boxes line color (Hairline Ash)
+theme[div_line]="#262C36"
+
+# Temperature / GPU thermal graph colors (Prism Emerald -> Refractor Amber -> Prism Coral)
+theme[temp_start]="#34E89E"
+theme[temp_mid]="#FFB020"
+theme[temp_end]="#FF5757"
+
+# CPU / GPU utilization graph colors (Spectral Cyan -> Astral Violet -> Prism Coral)
+theme[cpu_start]="#2CE6FF"
+theme[cpu_mid]="#C06BFF"
+theme[cpu_end]="#FF5757"
+
+# Mem/Disk free meter (Spectral Cyan -> Prism Emerald -> Chalk Bone)
+theme[free_start]="#2CE6FF"
+theme[free_mid]="#34E89E"
+theme[free_end]="#F2F4F8"
+
+# Mem/Disk cached meter (Spectral Cyan -> Refractor Amber -> Soft Chalk)
+theme[cached_start]="#2CE6FF"
+theme[cached_mid]="#FFB020"
+theme[cached_end]="#E4E8EF"
+
+# Mem/Disk available meter (Prism Emerald -> Spectral Cyan -> Chalk Bone)
+theme[available_start]="#34E89E"
+theme[available_mid]="#2CE6FF"
+theme[available_end]="#F2F4F8"
+
+# Mem/Disk used meter (Astral Violet -> Refractor Amber -> Prism Coral)
+theme[used_start]="#C06BFF"
+theme[used_mid]="#FFB020"
+theme[used_end]="#FF5757"
+
+# Download graph colors (Spectral Cyan -> Prism Emerald -> Chalk Bone)
+theme[download_start]="#2CE6FF"
+theme[download_mid]="#34E89E"
+theme[download_end]="#F2F4F8"
+
+# Upload graph colors (Astral Violet -> Prism Coral -> Refractor Amber)
+theme[upload_start]="#C06BFF"
+theme[upload_mid]="#FF5757"
+theme[upload_end]="#FFB020"
+
+# Process box color gradient (Spectral Cyan -> Astral Violet -> Prism Coral)
+theme[process_start]="#2CE6FF"
+theme[process_mid]="#C06BFF"
+theme[process_end]="#FF5757"

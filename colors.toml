@@ -1,0 +1,74 @@
+# Eroded Dreamscapes (`eroded-dreamscapes`) — Omarchy 4.6+ Theme Palette
+# "Refracted Ash" — Cool obsidian dark mode with crisp geometric sans/mono
+# typography and luminous spectral prism accents contrasting cracked-stone surrealism:
+#   - Void Basalt (#0D0F12), Deep Void (#07080A), Dust Slate (#161A20) & Hairline Ash (#262C36)
+#   - Spectral Cyan (#2CE6FF) primary focus, Prism Coral (#FF5757), Refractor Amber (#FFB020),
+#     Prism Emerald (#34E89E), & Astral Violet (#C06BFF)
+#   - Soft Chalk (#E4E8EF) & Chalk Bone (#F2F4F8) WCAG AAA foregrounds (15.8:1 / 17.5:1 on #0D0F12)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#2CE6FF"
+accent_secondary = "#C06BFF"
+cursor = "#2CE6FF"
+selection = "#161A20"
+selection_background = "#1E242E"
+selection_foreground = "#F2F4F8"
+muted = "#8B94A3"
+
+# Boot Splash & Login Accents
+splash_accent = "#2CE6FF"
+splash_foreground = "#F2F4F8"
+
+# Backgrounds (Void Basalt, Deep Void & Dust Slate)
+background = "#0D0F12"
+dark_surface = "#07080A"
+dark_background = "#07080A"
+darker_background = "#050608"
+lighter_background = "#161A20"
+
+# Foregrounds (Soft Chalk, Chalk Bone & Cracked Pebble)
+foreground = "#E4E8EF"
+dark_foreground = "#8B94A3"
+light_foreground = "#D5DCE6"
+bright_foreground = "#F2F4F8"
+
+# Hyprland & Shell Active/Inactive Borders (Spectral Cyan -> Astral Violet -> Prism Coral 45deg)
+hyprland_active_border = "rgba(2CE6FFff) rgba(C06BFFee) rgba(FF5757ee) 45deg"
+hyprland_inactive_border = "rgba(262C36bb)"
+
+# Semantic Colors (Verified WCAG AA/AAA Contrast on #0D0F12)
+red = "#FF5757"
+green = "#34E89E"
+yellow = "#FFB020"
+orange = "#FF8438"
+blue = "#5AA9FF"
+magenta = "#C06BFF"
+cyan = "#2CE6FF"
+brown = "#9C7B63"
+
+bright_red = "#FF7373"
+bright_green = "#5FF0B3"
+bright_yellow = "#FFC552"
+bright_blue = "#7EC0FF"
+bright_magenta = "#D391FF"
+bright_cyan = "#68EEFF"
+
+# Standard 16-Color ANSI Palette (Ghostty, Alacritty, Foot, Kitty, Neovim)
+color0 = "#0D0F12"
+color1 = "#FF5757"
+color2 = "#34E89E"
+color3 = "#FFB020"
+color4 = "#5AA9FF"
+color5 = "#C06BFF"
+color6 = "#2CE6FF"
+color7 = "#E4E8EF"
+color8 = "#262C36"
+color9 = "#FF5757"
+color10 = "#34E89E"
+color11 = "#FFB020"
+color12 = "#7EC0FF"
+color13 = "#C06BFF"
+color14 = "#2CE6FF"
+color15 = "#F2F4F8"

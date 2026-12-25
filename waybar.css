@@ -1,0 +1,19 @@
+/* Eroded Dreamscapes — Waybar Root Color Palette ("Refracted Ash") */
+@define-color background #0D0F12;
+@define-color void_basalt #0D0F12;
+@define-color deep_void #07080A;
+@define-color surface #161A20;
+@define-color dust_slate #161A20;
+@define-color chrome #262C36;
+@define-color selection #1E242E;
+@define-color foreground #E4E8EF;
+@define-color bright_foreground #F2F4F8;
+@define-color muted #8B94A3;
+@define-color accent #2CE6FF;
+@define-color accent_secondary #C06BFF;
+@define-color prism_coral #FF5757;
+@define-color refractor_amber #FFB020;
+@define-color prism_emerald #34E89E;
+@define-color astral_violet #C06BFF;
+@define-color critical #FF5757;
+@define-color border #262C36;

@@ -1,0 +1,128 @@
+# Eroded Dreamscapes — Omarchy 4.6+ Shell Theme ("Refracted Ash")
+#   Bar:       Void Basalt (#0D0F12) with Hairline Ash (#262C36) border & Spectral Cyan (#2CE6FF) active focus
+#   Surfaces:  Void Basalt (#0D0F12), Deep Void (#07080A) & Dust Slate (#161A20)
+#   Borders:   Spectral Cyan (#2CE6FF) -> Astral Violet (#C06BFF) -> Prism Coral (#FF5757) 45deg
+#   Signals:   Prism Emerald (#34E89E OK), Refractor Amber (#FFB020 Warn), Prism Coral (#FF5757 Err)
+
+[bar]
+background       = "#0D0F12"
+background-alpha = 0.90
+text             = "#E4E8EF"
+active           = "#2CE6FF"
+scale-with-font  = true
+size-horizontal  = 28
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(2CE6FFff) rgba(C06BFFee) rgba(FF5757ee) 45deg"
+active-border-foreground = "rgba(2CE6FFf2) rgba(C06BFFe6) rgba(FF5757e0) 45deg"
+
+[controls]
+normal-color        = "#E4E8EF"
+normal-fill-alpha   = 0.06
+normal-border       = "#262C36"
+normal-border-width = 1
+normal-border-alpha = 0.88
+
+hover-cursor-color        = "#F2F4F8"
+hover-cursor-fill-alpha   = 0.14
+hover-cursor-border       = "#2CE6FF"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.88
+
+focus-color        = "#2CE6FF"
+focus-fill-alpha   = 0.18
+focus-border       = "#2CE6FF"
+focus-border-width = 1
+focus-border-alpha = 0.96
+
+selected-color        = "#2CE6FF"
+selected-fill-alpha   = 0.92
+selected-border       = "#C06BFF"
+selected-border-width = 1
+selected-border-alpha = 0.94
+
+pressed-fill-alpha   = 0.26
+selection-fill-alpha = 0.42
+
+[popups]
+background       = "#161A20"
+background-alpha = 0.95
+text             = "#E4E8EF"
+border           = "hyprland.active-border"
+border-alpha     = 0.92
+
+[tooltip]
+background       = "#07080A"
+background-alpha = 0.96
+text             = "#F2F4F8"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.90
+
+[notifications]
+background       = "#161A20"
+background-alpha = 0.95
+text             = "#E4E8EF"
+border           = "hyprland.active-border"
+border-alpha     = 0.92
+countdown        = "#2CE6FF"
+
+[launcher]
+background                = "#0D0F12"
+background-alpha          = 0.94
+text                      = "#E4E8EF"
+border                    = "hyprland.active-border"
+border-alpha              = 0.95
+scrim                     = "#07080A"
+scrim-alpha               = 0.78
+selected-background       = "#161A20"
+selected-background-alpha = 0.96
+selected-text             = "#2CE6FF"
+selected-border           = "#2CE6FF"
+selected-border-alpha     = 0.95
+
+[menu]
+background                = "#161A20"
+background-alpha          = 0.95
+text                      = "#E4E8EF"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.92
+scrim                     = "#07080A"
+scrim-alpha               = 0.78
+selected-background       = "#262C36"
+selected-background-alpha = 0.96
+selected-text             = "#2CE6FF"
+selected-border           = "#2CE6FF"
+selected-border-alpha     = 0.92
+
+[polkit]
+background       = "#161A20"
+background-alpha = 0.96
+text             = "#E4E8EF"
+text-error       = "#FF5757"
+border           = "hyprland.active-border"
+border-error     = "#FF5757"
+border-alpha     = 0.94
+scrim            = "#07080A"
+scrim-alpha      = 0.82
+accent           = "#2CE6FF"
+
+[lock]
+background       = "#0D0F12"
+background-alpha = 0.92
+text             = "#F2F4F8"
+placeholder      = "#8B94A3"
+text-error       = "#FF5757"
+border           = "rgba(2CE6FFee) rgba(C06BFFee) rgba(FF5757ee) 45deg"
+border-active    = "rgba(2CE6FFff) rgba(C06BFFff) 45deg"
+border-error     = "#FF5757"
+border-alpha     = 0.96
+selection        = "#2CE6FF"
+selection-alpha  = 0.42
+
+[image-picker]
+text                    = "#E4E8EF"
+selected-border         = "#2CE6FF"
+selected-border-alpha   = 0.98
+unselected-border       = "#262C36"
+unselected-border-alpha = 0.84
